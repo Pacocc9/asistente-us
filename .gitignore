@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secretos
+.env
+
+# Datos
+data/raw/*
+!data/raw/.gitkeep
+chroma_db/
+
+# Node
+node_modules/
+dist/
+
+# Editor
+.vscode/
+.idea/

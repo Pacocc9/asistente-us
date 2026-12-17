@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+requests
+pymupdf
+sentence-transformers
+chromadb
+groq
+python-dotenv
+pytest
