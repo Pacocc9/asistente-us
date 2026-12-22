@@ -7,6 +7,7 @@ import chromadb
 from sentence_transformers import SentenceTransformer
 
 from rag.ingesta import trocear_pdf
+from rag.organizar import datos_del_nombre
 
 MODELO = "intfloat/multilingual-e5-small"
 RUTA_DB = Path(__file__).resolve().parents[2] / "chroma_db"
@@ -45,6 +46,7 @@ def indexar(carpeta: Path = RUTA_PDFS) -> None:
     for pdf in sorted(carpeta.glob("*.pdf")):
         for i, fragmento in enumerate(trocear_pdf(pdf)):
             datos = {k: v for k, v in fragmento.items() if k != "texto" and v is not None}
+            datos.update(datos_del_nombre(pdf.name))            
             datos["siglas"] = pdf.stem.split("_")[1].upper()  # "2050035_pgpi_g1..." -> "PGPI"
             for n, trozo in enumerate(dividir(fragmento["texto"])):
                 ids.append(f"{pdf.stem}-{i}-{n}")

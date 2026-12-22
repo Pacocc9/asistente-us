@@ -30,6 +30,7 @@ def es_ruido(linea: str, asignatura: str | None) -> bool:
         linea == "PROYECTO DOCENTE"
         or re.fullmatch(r"CURSO \d{4}-\d{2}", linea) is not None
         or (linea.startswith("Clases ") and " Grupo " in linea)
+        or (linea.startswith("Grp ") and "Clases" in linea)
         or linea == asignatura
     )
 
@@ -46,11 +47,11 @@ TITULOS = {normalizar(a): a for a in APARTADOS}
 def leer_metadatos(texto: str) -> dict:
     """Busca los datos de cabecera: 'Nombre asignatura: ...', etc."""
     patrones = {
-        "asignatura": r"Nombre asignatura:\s*(.+)",
+        "asignatura": r"(?-i:PROYECTO DOCENTE)\s*\n\s*(.+)",
         "codigo": r"C[oó]digo asig\w*:\s*(\d+)",
         "titulacion": r"Titulaci[oó]n:\s*(.+)",
         "curso_academico": r"CURSO\s+(\d{4}-\d{2})",
-        "grupo": r"Clases .+ Grupo (\d+)",
+        "grupo": r"(?:Clases .+ Grupo|Grp) (\d+)",
     }
     datos = {}
     for clave, patron in patrones.items():
