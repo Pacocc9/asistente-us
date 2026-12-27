@@ -1,12 +1,14 @@
 """Índice: calcula los embeddings de los fragmentos y los guarda en Chroma."""
+import re
 import sys
+import unicodedata
 from functools import cache
 from pathlib import Path
 
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-from rag.ingesta import trocear_normativa,trocear_pdf
+from rag.ingesta import trocear_normativa, trocear_pdf
 from rag.organizar import datos_del_nombre
 
 MODELO = "intfloat/multilingual-e5-small"
@@ -51,8 +53,8 @@ def indexar(carpeta: Path = RUTA_PDFS) -> None:
     for pdf in sorted(carpeta.glob("*.pdf")):
         for i, fragmento in enumerate(trocear_pdf(pdf)):
             datos = {k: v for k, v in fragmento.items() if k != "texto" and v is not None}
-            datos.update(datos_del_nombre(pdf.name))            
-            datos["siglas"] = pdf.stem.split("_")[1].upper()  # "2050035_pgpi_g1..." -> "PGPI"
+            datos.update(datos_del_nombre(pdf.name))
+            datos["siglas"] = pdf.stem.split("_")[1].upper()
             for n, trozo in enumerate(dividir(fragmento["texto"])):
                 ids.append(f"{pdf.stem}-{i}-{n}")
                 textos.append(trozo)
@@ -71,7 +73,7 @@ def indexar(carpeta: Path = RUTA_PDFS) -> None:
                 ids.append(f"{ruta.stem}-{i}-{n}")
                 textos.append(trozo)
                 metadatos.append(datos)
-    
+
     # Al texto le añadimos asignatura y apartado: así "nota mínima de Criptografía"
     # se parece más al trozo de evaluación de Criptografía. E5 pide el prefijo "passage: ".
     entradas = [
@@ -85,15 +87,65 @@ def indexar(carpeta: Path = RUTA_PDFS) -> None:
     print(f"Indexados {len(ids)} trozos de {len(list(carpeta.glob('*.pdf')))} PDFs")
 
 
-def buscar(pregunta: str, k: int = 4) -> list[dict]:
-    vector = modelo().encode(f"query: {pregunta}", normalize_embeddings=True)
-    r = coleccion().query(query_embeddings=[vector.tolist()], n_results=k)
-    return [
-        {**meta, "texto": texto, "distancia": distancia}
-        for texto, meta, distancia in zip(
-            r["documents"][0], r["metadatas"][0], r["distances"][0]
-        )
-    ]
+def normalizar(texto: str) -> str:
+    texto = unicodedata.normalize("NFD", texto.lower())
+    return "".join(c for c in texto if unicodedata.category(c) != "Mn")
+
+
+@cache
+def catalogo() -> dict[str, str]:
+    """Patrón de búsqueda -> siglas, para cada asignatura indexada.
+
+    Para IISSI1 acepta "iissi1", "iissi 1" e "iissi-1"; también el nombre completo.
+    """
+    patrones = {}
+    for meta in coleccion().get(include=["metadatas"])["metadatas"]:
+        siglas = meta.get("siglas")
+        if not siglas or siglas == "NORMATIVA US":
+            continue
+        letras_numero = re.fullmatch(r"([a-z]+)-?(\d+)", siglas.lower())
+        if letras_numero:
+            patron = rf"\b{letras_numero[1]}[\s-]?{letras_numero[2]}\b"
+        else:
+            patron = rf"\b{re.escape(siglas.lower())}\b"
+        patrones[patron] = siglas
+        patrones[rf"\b{re.escape(normalizar(meta['asignatura']))}\b"] = siglas
+    return patrones
+
+
+def asignaturas_en(pregunta: str) -> list[str]:
+    """Siglas de las asignaturas que nombra la pregunta (por siglas o por nombre)."""
+    q = normalizar(pregunta)
+    return sorted({siglas for patron, siglas in catalogo().items() if re.search(patron, q)})
+
+
+def buscar(pregunta: str, k: int = 4, k_normativa: int = 4) -> list[dict]:
+    """Busca k trozos de proyectos docentes y, aparte, k_normativa trozos de la normativa.
+
+    Se busca por separado porque, si no, los trozos de 45 asignaturas que hablan de
+    convocatorias tapan a los pocos trozos de la normativa general. Si la pregunta
+    nombra una asignatura, solo se buscan trozos de esa asignatura.
+    """
+    vector = modelo().encode(f"query: {pregunta}", normalize_embeddings=True).tolist()
+
+    def consulta(n: int, filtro: dict) -> list[dict]:
+        r = coleccion().query(query_embeddings=[vector], n_results=n, where=filtro)
+        return [
+            {**meta, "texto": texto, "distancia": distancia}
+            for texto, meta, distancia in zip(
+                r["documents"][0], r["metadatas"][0], r["distances"][0]
+            )
+        ]
+
+    nombradas = asignaturas_en(pregunta)
+    if nombradas:
+        # Con el filtro solo compiten trozos de esa asignatura: pedimos más para no
+        # perder el que tiene el dato (por ejemplo, el final de un apartado largo).
+        filtro = {"siglas": {"$in": nombradas}}
+        k = max(k, 8)
+    else:
+        filtro = {"siglas": {"$ne": "NORMATIVA US"}}
+    return consulta(k, filtro) + consulta(k_normativa, {"siglas": "NORMATIVA US"})
 
 
 if __name__ == "__main__":

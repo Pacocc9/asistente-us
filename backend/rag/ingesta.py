@@ -26,12 +26,15 @@ APARTADOS = [
 def es_ruido(linea: str, asignatura: str | None) -> bool:
     """Cabeceras y pies que se repiten en cada página y no aportan nada."""
     linea = linea.strip()
-    return (
+    return bool(
         linea == "PROYECTO DOCENTE"
-        or re.fullmatch(r"CURSO \d{4}-\d{2}", linea) is not None
-        or (linea.startswith("Clases ") and " Grupo " in linea)
-        or (linea.startswith("Grp ") and "Clases" in linea)
         or linea == asignatura
+        or re.fullmatch(r"CURSO \d{4}-\d{2}", linea)
+        or re.fullmatch(r"Última modificación \d{2}/\d{2}/\d{4}", linea)
+        or re.fullmatch(r"Página \d+ de \d+", linea)
+        or re.fullmatch(r"(Grupo|Grp) \d+ \(\d+\)", linea)
+        # "Clases Teóricas X Grupo 1 (1)", "Grp de Clases Teórico-prácticas de X (1)"...
+        or (linea.startswith(("Clases ", "Grp ")) and re.search(r"\(\d+\)$", linea))
     )
 
 
@@ -91,6 +94,15 @@ def trocear_pdf(ruta: Path) -> list[dict]:
     ]
 
 
+if __name__ == "__main__":
+    carpeta = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("../data/raw")
+    for pdf in sorted(carpeta.glob("*.pdf")):
+        fragmentos = trocear_pdf(pdf)
+        print(f"\n=== {pdf.name}: {fragmentos[0]['asignatura']} ({fragmentos[0]['curso_academico']})")
+        for f in fragmentos:
+            print(f"  p.{f['pagina']:<3} {f['apartado']:<55} {len(f['texto']):>6} caracteres")
+
+
 ARTICULO = re.compile(r"^(Art[íi]culo \d+\.\s+[A-ZÁÉÍÓÚ].*|Disposici[oó]n (adicional|transitoria|final|derogatoria) .+)$")
 
 
@@ -119,11 +131,3 @@ def trocear_normativa(ruta: Path, titulo: str) -> list[dict]:
         for f in fragmentos
         if f["lineas"]
     ]
-
-if __name__ == "__main__":
-    carpeta = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("../data/raw")
-    for pdf in sorted(carpeta.glob("*.pdf")):
-        fragmentos = trocear_pdf(pdf)
-        print(f"\n=== {pdf.name}: {fragmentos[0]['asignatura']} ({fragmentos[0]['curso_academico']})")
-        for f in fragmentos:
-            print(f"  p.{f['pagina']:<3} {f['apartado']:<55} {len(f['texto']):>6} caracteres")
