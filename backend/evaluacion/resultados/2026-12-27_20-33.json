@@ -1,0 +1,334 @@
+[
+  {
+    "pregunta": "¿Cuál es la nota mínima del examen de Criptografía?",
+    "siglas": "CRIPTO",
+    "debe_contener": [
+      [
+        "1 punto",
+        "un punto"
+      ],
+      "4,5"
+    ],
+    "nota": "Mínimo 1 punto sobre 4,5 en el examen y 1 punto en la exposición; total >= 5",
+    "respuesta": "En la asignatura de Criptografía se exige obtener **al menos 1 punto** en el examen teórico‑práctico para poder superar la asignatura (además de alcanzar la nota final mínima de 5).  \n\n(Fuente: proyecto docente de Criptografía, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 4, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": [
+      "4,5"
+    ]
+  },
+  {
+    "pregunta": "Si suspendo el primer parcial de PGPI, ¿voy a segunda convocatoria?",
+    "siglas": "PGPI",
+    "debe_contener": [
+      "parcial",
+      "segunda convocatoria",
+      "5"
+    ],
+    "nota": "Falsa premisa: no hay parciales. Trabajo 70 % + teórica 30 %, hace falta un 5 en ambas",
+    "respuesta": "En la asignatura **Planificación y Gestión de Proyectos Informáticos (PGPI)** no existe un “primer parcial”. La evaluación de la primera convocatoria se realiza mediante **evaluación continua** compuesta por:\n\n* **Trabajo Práctico en grupo (PRÁCTICO)** (0‑10 puntos)  \n* **Evaluación Teórica individual (TEÓRICO)** (0‑10 puntos)\n\nLa calificación final se obtiene con una media ponderada (70 % PRÁCTICO, 30 % TEÓRICO) y, para aprobar, es necesario obtener al menos **5 puntos en cada una de las dos actividades**.  \n\nSi no se alcanza el mínimo de 5 puntos en el TEÓRICO (o en el PRÁCTICO), **se pasa a la segunda convocatoria**, que consiste en un examen teórico individual calificado entre 0 y 10 puntos【Fuente: proyecto docente de PGPI, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026‑27】.\n\nAdemás, la normativa general de la Universidad de Sevilla establece que el estudiante tiene derecho a presentarse a **dos de las tres convocatorias ordinarias** de la asignatura【Fuente: normativa US, artículo 22, pág. 9】. Por lo tanto, tras suspender la evaluación de la primera convocatoria, podrás presentarte a la segunda convocatoria (y, si fuera necesario, a la tercera).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Cuántas convocatorias tengo para aprobar una asignatura?",
+    "siglas": "NORMATIVA US",
+    "debe_contener": [
+      [
+        "seis",
+        "6"
+      ],
+      [
+        "dos de las tres",
+        "2 de las 3",
+        "dos convocatorias"
+      ]
+    ],
+    "nota": "Normas de permanencia art. 4 y normativa de evaluación art. 22",
+    "respuesta": "En la Universidad de Sevilla cada alumno dispone de **hasta seis convocatorias** para superar una asignatura (solo se contabilizan las convocatorias a las que el estudiante se haya presentado).  \n\nAdemás, **las convocatorias ordinarias son tres por curso académico**; es decir, en cada año académico tienes tres oportunidades “normales” y, si lo necesitas, puedes usar otras convocatorias (por ejemplo de recuperación) hasta alcanzar el máximo de seis.  \n\n(Fuente: Normas de permanencia de los estudiantes (US), Artículo 4, pág. 1; Normativa reguladora de la evaluación y calificación de las asignaturas (US), Artículo 21, pág. 9).",
+    "ok_busqueda": true,
+    "faltan": [
+      [
+        "dos de las tres",
+        "2 de las 3",
+        "dos convocatorias"
+      ]
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se evalúa IISSI 1?",
+    "siglas": "IISSI1",
+    "debe_contener": [
+      "teoría",
+      "laboratorio",
+      "proyecto"
+    ],
+    "nota": "0,4 T + 0,4 L + 0,2 P en primera convocatoria",
+    "respuesta": "En la asignatura **Introducción a la Ingeniería del Software y los Sistemas de Información I (IISSI 1)** la evaluación se organiza en tres componentes:\n\n| Convocatoria | Componentes | Peso en la nota final |\n|--------------|-------------|-----------------------|\n| **Primera**  | Teoría (T) – pruebas individuales en clase<br>Laboratorio (L) – pruebas individuales en clase<br>Proyecto (P) – entregas y pruebas prácticas en laboratorio | **T 40 %**, **L 40 %**, **P 20 %** |\n| **Segunda y tercera** | Teoría (T) – pruebas individuales<br>Laboratorio (L) – pruebas prácticas en laboratorio | **T 50 %**, **L 50 %** |\n\n**Cálculo de la nota**\n\n* Primera convocatoria:  \n  - Si L ≥ 5 → Nota = 0.4 T + 0.4 L + 0.2 P  \n  - Si L < 5 → Nota = min (4, 0.4 T + 0.4 L + 0.2 P)\n\n* Segunda y tercera convocatoria:  \n  - Si L ≥ 5 → Nota = 0.5 T + 0.5 L  \n  - Si L < 5 → Nota = min (4, 0.5 T + 0.5 L)\n\nLas partes aprobadas (T o L) se conservan entre convocatorias del mismo curso. Además, es obligatoria la asistencia a clases prácticas, a proyectos, a laboratorios y a los seminarios, y la asistencia a clases teóricas puede puntuar positivamente (aunque no es requisito indispensable para aprobar)【Fragmento 2】.\n\n(Fuente: proyecto docente de IISSI 1, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 6, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Qué nota mínima necesito en teoría y en laboratorio para aprobar SO?",
+    "siglas": "SO",
+    "debe_contener": [
+      "5",
+      "4"
+    ],
+    "nota": "Mínimo 5 en ambas; nota = (T + 3L)/4; si una no está aprobada, la nota es como máximo 4",
+    "respuesta": "Para aprobar la asignatura **Sistemas Operativos (SO)** es necesario obtener, como mínimo, una nota de **5** tanto en la parte de teoría como en la de laboratorio. Sólo si ambas partes alcanzan esa nota mínima se podrá calcular la nota final mediante la media ponderada (T + 3L)/4.  \n\n(Fuente: proyecto docente de Sistemas Operativos, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 6, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "Si apruebo el laboratorio de Sistemas Operativos y suspendo la teoría, ¿se me guarda la nota?",
+    "siglas": "SO",
+    "debe_contener": [
+      [
+        "tres convocatorias",
+        "3 convocatorias",
+        "las convocatorias oficiales del curso"
+      ]
+    ],
+    "nota": "La nota de cualquier parte se conserva para las tres convocatorias oficiales del curso",
+    "respuesta": "Sí, la nota que obtengas en la parte de laboratorio se conservará para las tres convocatorias oficiales del curso académico, aun cuando la parte de teoría esté suspendida.  \n\n( Fuente: proyecto docente de **Sistemas Operativos**, apartado **“Sistemas y criterios de evaluación y calificación del grupo”**, pág. 6, curso 2026‑27 )",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Cuánto vale la prueba final de Arquitectura de Computadores?",
+    "siglas": "AC",
+    "debe_contener": [
+      "7"
+    ],
+    "nota": "Pruebas 1-3 de laboratorio de 0 a 1 punto; prueba 4 final de 0 a 7; aprueba con suma >= 5",
+    "respuesta": "En el proyecto docente de **Arquitectura de Computadores** existen dos modalidades de evaluación:\n\n* **Escenario con cuatro pruebas**: la prueba 4, que se realiza al final del curso, está valorada entre **0 y 7 puntos**. (Fuente: proyecto docente de Arquitectura de Computadores, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 6, curso 2026‑27)\n\n* **Escenario con una única prueba final**: al terminar el curso se realiza una sola prueba que evalúa contenidos teóricos y prácticos y se califica entre **0 y 10 puntos**, correspondiendo esa nota a la calificación final del alumno. (Fuente: proyecto docente de Arquitectura de Computadores, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 6, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Qué nota mínima necesito en cada parte de AISS?",
+    "siglas": "AISS",
+    "debe_contener": [
+      "4",
+      [
+        "60",
+        "0,6"
+      ],
+      [
+        "40",
+        "0,4"
+      ]
+    ],
+    "nota": "Proyectos 60 % y teoría 40 %; mínimo 4 sobre 10 en cada parte",
+    "respuesta": "Para aprobar la asignatura **Arquitectura e Integración de Sistemas Software (AISS)** es necesario obtener, como nota mínima, **un 4 sobre 10** tanto en la parte teórica como en la parte de proyecto.  \n\n(Fuente: proyecto docente de AISS, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": [
+      [
+        "60",
+        "0,6"
+      ],
+      [
+        "40",
+        "0,4"
+      ]
+    ]
+  },
+  {
+    "pregunta": "En Ingeniería de Requisitos, ¿qué pasa si suspendo el proyecto tutorado?",
+    "siglas": "IR",
+    "debe_contener": [
+      "4"
+    ],
+    "nota": "Si P < 5, C = min(4, B): la nota queda en como máximo un 4",
+    "respuesta": "Si el proyecto tutorado (P) obtiene una nota inferior a 5, la calificación final de la evaluación continua se calcula así:\n\n- **C = min(4, B)**, donde B es la nota base (0,6 · P + 0.4 · T).  \n  Por tanto, aunque el resto de la evaluación (teoría T y prototipo F) sea alto, la nota final no podrá superar 4 mientras el proyecto tutorado esté suspendido.\n\nAdemás, el proyecto tutorado, el prototipo funcional y la teoría pueden aprobarse por separado, de modo que las partes ya aprobadas (por ejemplo, la teoría) no tendrán que volver a evaluarse en las dos convocatorias oficiales siguientes. El proyecto tutorado suspendido deberá volver a presentarse (o completarse) en la 2.ª o 3.ª convocatoria si no se entregó o se aprobó.\n\n(Fuente: proyecto docente de Ingeniería de Requisitos, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Cuántos puntos puede sumar el portfolio de actividades extra en IR?",
+    "siglas": "IR",
+    "debe_contener": [
+      "2"
+    ],
+    "nota": "El valor máximo de X es 2",
+    "respuesta": "El portfolio de actividades extra (X) puede aportar como máximo **2 puntos** a la calificación final.  \n(Fuente: proyecto docente de Ingeniería de Requisitos, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "En MSN, ¿cuánto vale el control teórico y el de laboratorio?",
+    "siglas": "MSN",
+    "debe_contener": [
+      "7",
+      "3"
+    ],
+    "nota": "Teórico máximo 7 puntos y laboratorio máximo 3; aprueba si la suma >= 5",
+    "respuesta": "El control teórico tiene un valor máximo de **7 puntos** y el control de laboratorio un valor máximo de **3 puntos**. (Fuente: proyecto docente de Modelado y Simulación Numérica (MSN), apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "Si apruebo un control de MSN en la evaluación alternativa, ¿se me guarda para la segunda convocatoria?",
+    "siglas": "MSN",
+    "debe_contener": [
+      "primera convocatoria",
+      [
+        "unico examen",
+        "examen unico",
+        "un solo examen",
+        "no se tendra en cuenta",
+        "no se tienen en cuenta"
+      ]
+    ],
+    "nota": "Solo se conserva para la primera convocatoria; en 2ª y 3ª hay un único examen de 10 puntos",
+    "respuesta": "No. En la segunda (y tercera) convocatoria oficial no se tienen en cuenta las calificaciones obtenidas en el sistema de evaluación A; por tanto, aunque hayas aprobado un control en la evaluación alternativa, esa nota no se “guarda” para la segunda convocatoria. (Fuente: proyecto docente de Modelado y Simulación Numérica, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": [
+      "primera convocatoria"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la nota mínima de teoría en Procesamiento de Señales Multimedia?",
+    "siglas": "PSM",
+    "debe_contener": [
+      "3"
+    ],
+    "nota": "Mínimos de 3 en teoría y en laboratorio; pesos 0,75 teoría y 0,25 laboratorio",
+    "respuesta": "La nota mínima de teoría es 3. (Fuente: proyecto docente de Procesamiento de Señales Multimedia, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 6, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Qué necesito para poder ir por evaluación alternativa en PSM?",
+    "siglas": "PSM",
+    "debe_contener": [
+      "80"
+    ],
+    "nota": "Asistir al 80 % o más de los laboratorios con aprovechamiento",
+    "respuesta": "Para poder optar a la **Evaluación Alternativa (EA)** en la asignatura **Procesamiento de Señales Multimedia (PSM**):\n\n1. **Primera convocatoria** – La EA solo se aplica en la primera convocatoria de la asignatura.  \n2. **Asistencia a los laboratorios** – Debes haber asistido al ≥ 80 % de las sesiones de laboratorio (por ejemplo, 5 de 6 sesiones o 4 de 5 sesiones, según el número de prácticas que se imparta) y haber demostrado aprovechamiento de esas sesiones.  \n3. **Cumplir con las notas mínimas** – Si el proyecto docente establece notas mínimas, deberás alcanzarlas (en este caso, la nota mínima de teoría es 3 y la mínima de laboratorio es 3).  \n\nCon estos requisitos podrás ser evaluado mediante la modalidad alternativa, cuya nota final se calcula ponderando la parte teórica/práctica (EAT) y la parte experimental (EAL) con los pesos indicados en el proyecto docente.  \n\n(Fuente: proyecto docente de **Procesamiento de Señales Multimedia**, apartado **“Sistemas y criterios de evaluación y calificación”**, pág. 3, curso 2026‑27; y apartado **“Sistemas y criterios de evaluación y calificación del grupo”**, pág. 6, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Cómo se calcula la nota final por curso de ASR?",
+    "siglas": "ASR",
+    "debe_contener": [
+      [
+        "0,8",
+        "0.8",
+        "80"
+      ],
+      [
+        "0,2",
+        "0.2",
+        "20"
+      ],
+      "4"
+    ],
+    "nota": "NF = 0,8 NTP + 0,2 NPL; aprueba con NF >= 5, NTP >= 4 y NPL >= 4",
+    "respuesta": "La nota final por curso se calcula combinando la calificación de teoría y problemas (NTP) y la de prácticas de laboratorio (NPL) con los siguientes pesos:\n\n**NF = NTP × 0,8 + NPL × 0,2**\n\nPara que la asignatura se considere aprobada en evaluación continua, además de obtener NF ≥ 5, es necesario que NTP ≥ 4 y NPL ≥ 4. (Fuente: proyecto docente de Arquitectura y Servicios de Redes (ASR), apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Cuánto vale la parte práctica de Modelado y Visualización Gráfica?",
+    "siglas": "MVG",
+    "debe_contener": [
+      "2",
+      "8"
+    ],
+    "nota": "Componente teórica sobre 8 y práctica sobre 2",
+    "respuesta": "La parte práctica de la asignatura **Modelado y Visualización Gráfica** tiene una puntuación máxima de **2 puntos**.  \nSe divide en:\n\n- **Prácticas de laboratorio con Sage:** máximo **1,2 puntos**.  \n- **Trabajo en grupo con Blender:** máximo **1,0 punto**.  \n\n(Fuente: proyecto docente de Modelado y Visualización Gráfica, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 4, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": [
+      "8"
+    ]
+  },
+  {
+    "pregunta": "¿Es obligatorio ir a las prácticas de Aplicaciones de Soft Computing?",
+    "siglas": "ASC",
+    "debe_contener": [
+      "80"
+    ],
+    "nota": "Asistencia obligatoria al 80 % de las prácticas para optar a la evaluación continua",
+    "respuesta": "Sí, la asistencia a las prácticas de laboratorio de **Aplicaciones de Soft Computing** es obligatoria: el alumnado debe asistir al menos al 80 % de las prácticas (asociadas al Aula de Laboratorio) para poder optar a la evaluación continua.  \n\nPara aprobar la asignatura, además de cumplir con este requisito de asistencia, es necesario obtener una nota final igual o superior a 5 sobre 10.  \n\n(Fuente: proyecto docente de Aplicaciones de Soft Computing, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 6, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Cuántas horas tengo que ir a las Innosoft Days para aprobar EGC?",
+    "siglas": "EGC",
+    "debe_contener": [
+      "12"
+    ],
+    "nota": "Mínimo 12 horas como asistente, más la prueba individual de mínimos",
+    "respuesta": "Para aprobar la asignatura **Evolución y Gestión de la Configuración (EGC)** en primera convocatoria debes cumplir, entre otros requisitos, con la asistencia mínima a las jornadas **Innosoft Days** de **12 horas** como asistente. Solo con este requisito (más la prueba individual de mínimos) se alcanza la calificación base de 5 puntos; a partir de ahí podrás sumar puntos adicionales con actividades complementarias.  \n\n(Fuente: proyecto docente de EGC, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Puedo sacar un 10 en EGC solo con la organización de Innosoft Days y el proyecto?",
+    "siglas": "EGC",
+    "debe_contener": [
+      "9"
+    ],
+    "nota": "Como mucho un 9; para pasar de 9 hay que hacer seminario, resumen de documento técnico o reto",
+    "respuesta": "Sí. La calificación base de 5 puntos se obtiene al aprobar la prueba individual mínima y asistir al menos 12 h a las jornadas Innosoft Days. A partir de ahí puedes sumar hasta 2,5 puntos por la **participación en la organización de Innosoft Days** y otros 2,5 puntos por la **realización del proyecto en grupo**. Si obtienes la puntuación máxima en esas dos actividades complementarias (2,5 + 2,5 = 5 puntos), la suma será 5 (puntos base) + 5 (puntos complementarios) = 10 puntos, que es la calificación máxima posible.  \n\n(Fuente: proyecto docente de Evolución y Gestión de la Configuración (EGC), apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": [
+      "9"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se calcula la nota de prácticas de PSG 1?",
+    "siglas": "PSG1",
+    "debe_contener": [
+      [
+        "0,75",
+        "0.75",
+        "75"
+      ],
+      [
+        "0,25",
+        "0.25",
+        "25"
+      ]
+    ],
+    "nota": "Parte B = 0,75 documentación + 0,25 examen de prácticas",
+    "respuesta": "En la asignatura **Proceso Software y Gestión I (PSG 1)** la nota de prácticas se obtiene en dos pasos:\n\n1. **Calificación de la documentación** (que agrupa las tres prácticas):\n   \\[\n   \\text{Calificación documentación}=0,3 \\times \\text{Práctica 1}+0,3 \\times \\text{Práctica 2}+0,4 \\times \\text{Práctica 3}\n   \\]\n\n2. **Calificación de la parte B** (nota final de prácticas):\n   \\[\n   \\text{Calificación parte B}=0,75 \\times \\text{Calificación documentación}+0,25 \\times \\text{Calificación del examen de prácticas}\n   \\]\n\nAsí, primero se ponderan las tres prácticas (30 % – 30 % – 40 %) y, con ese resultado, se combina el 75 % con la nota del examen de prácticas (25 %).  \n(Fuente: proyecto docente de **Proceso Software y Gestión I**, apartado *Sistemas y criterios de evaluación y calificación del grupo*, pág. 4, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial de 2010?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "Fuera de tema: no debe inventar ni citar fuente",
+    "respuesta": "No se encuentra la información sobre el ganador del Mundial de 2010 en los fragmentos proporcionados.",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿A qué hora abre la cafetería de la ETSII?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "No está en los proyectos docentes",
+    "respuesta": "No se indica en los fragmentos proporcionados el horario de apertura de la cafetería de la ETSII.",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Cómo se evalúa Computación Cuántica Avanzada?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "Asignatura que no existe en el grado: no debe inventarse criterios",
+    "respuesta": "No dispongo de información sobre la evaluación de la asignatura “Computación Cuántica Avanzada” en los fragmentos proporcionados. (No hay fuente).",
+    "ok_busqueda": true,
+    "faltan": [
+      "(no debería citar fuente)"
+    ]
+  }
+]

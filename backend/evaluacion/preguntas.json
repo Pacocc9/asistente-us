@@ -1,0 +1,220 @@
+[
+  {
+    "pregunta": "¿Cuál es la nota mínima del examen de Criptografía?",
+    "siglas": "CRIPTO",
+    "debe_contener": [
+      [
+        "1 punto",
+        "un punto"
+      ],
+      "4,5"
+    ],
+    "nota": "Mínimo 1 punto sobre 4,5 en el examen y 1 punto en la exposición; total >= 5"
+  },
+  {
+    "pregunta": "Si suspendo el primer parcial de PGPI, ¿voy a segunda convocatoria?",
+    "siglas": "PGPI",
+    "debe_contener": [
+      "parcial",
+      "segunda convocatoria",
+      "5"
+    ],
+    "nota": "Falsa premisa: no hay parciales. Trabajo 70 % + teórica 30 %, hace falta un 5 en ambas"
+  },
+  {
+    "pregunta": "¿Cuántas convocatorias tengo para aprobar una asignatura?",
+    "siglas": "NORMATIVA US",
+       "debe_contener": [["seis", "6"], ["dos de las tres", "dos de esas tres", "2 de las 3", "dos convocatorias"]],
+    "nota": "Normas de permanencia art. 4 y normativa de evaluación art. 22"
+  },
+  {
+    "pregunta": "¿Cómo se evalúa IISSI 1?",
+    "siglas": "IISSI1",
+    "debe_contener": [
+      "teoría",
+      "laboratorio",
+      "proyecto"
+    ],
+    "nota": "0,4 T + 0,4 L + 0,2 P en primera convocatoria"
+  },
+  {
+    "pregunta": "¿Qué nota mínima necesito en teoría y en laboratorio para aprobar SO?",
+    "siglas": "SO",
+    "debe_contener": [
+      "5",
+      "4"
+    ],
+    "nota": "Mínimo 5 en ambas; nota = (T + 3L)/4; si una no está aprobada, la nota es como máximo 4"
+  },
+  {
+    "pregunta": "Si apruebo el laboratorio de Sistemas Operativos y suspendo la teoría, ¿se me guarda la nota?",
+    "siglas": "SO",
+    "debe_contener": [
+      [
+        "tres convocatorias",
+        "3 convocatorias",
+        "las convocatorias oficiales del curso"
+      ]
+    ],
+    "nota": "La nota de cualquier parte se conserva para las tres convocatorias oficiales del curso"
+  },
+  {
+    "pregunta": "¿Cuánto vale la prueba final de Arquitectura de Computadores?",
+    "siglas": "AC",
+    "debe_contener": [
+      "7"
+    ],
+    "nota": "Pruebas 1-3 de laboratorio de 0 a 1 punto; prueba 4 final de 0 a 7; aprueba con suma >= 5"
+  },
+  {
+    "pregunta": "¿Qué nota mínima necesito en cada parte de AISS?",
+    "siglas": "AISS",
+    "debe_contener": [
+      "4"
+    ],
+    "nota": "Proyectos 60 % y teoría 40 %; mínimo 4 sobre 10 en cada parte"
+  },
+  {
+    "pregunta": "En Ingeniería de Requisitos, ¿qué pasa si suspendo el proyecto tutorado?",
+    "siglas": "IR",
+    "debe_contener": [
+      "4"
+    ],
+    "nota": "Si P < 5, C = min(4, B): la nota queda en como máximo un 4"
+  },
+  {
+    "pregunta": "¿Cuántos puntos puede sumar el portfolio de actividades extra en IR?",
+    "siglas": "IR",
+    "debe_contener": [
+      "2"
+    ],
+    "nota": "El valor máximo de X es 2"
+  },
+  {
+    "pregunta": "En MSN, ¿cuánto vale el control teórico y el de laboratorio?",
+    "siglas": "MSN",
+    "debe_contener": [
+      "7",
+      "3"
+    ],
+    "nota": "Teórico máximo 7 puntos y laboratorio máximo 3; aprueba si la suma >= 5"
+  },
+  {
+    "pregunta": "Si apruebo un control de MSN en la evaluación alternativa, ¿se me guarda para la segunda convocatoria?",
+    "siglas": "MSN",
+    "debe_contener": [
+      [
+        "no se tienen en cuenta",
+        "no se tendra en cuenta",
+        "no se guarda",
+        "unico examen",
+        "examen unico"
+      ]
+    ],
+    "nota": "Solo se conserva para la primera convocatoria; en 2ª y 3ª hay un único examen de 10 puntos"
+  },
+  {
+    "pregunta": "¿Cuál es la nota mínima de teoría en Procesamiento de Señales Multimedia?",
+    "siglas": "PSM",
+    "debe_contener": [
+      "3"
+    ],
+    "nota": "Mínimos de 3 en teoría y en laboratorio; pesos 0,75 teoría y 0,25 laboratorio"
+  },
+  {
+    "pregunta": "¿Qué necesito para poder ir por evaluación alternativa en PSM?",
+    "siglas": "PSM",
+    "debe_contener": [
+      "80"
+    ],
+    "nota": "Asistir al 80 % o más de los laboratorios con aprovechamiento"
+  },
+  {
+    "pregunta": "¿Cómo se calcula la nota final por curso de ASR?",
+    "siglas": "ASR",
+    "debe_contener": [
+      [
+        "0,8",
+        "0.8",
+        "80"
+      ],
+      [
+        "0,2",
+        "0.2",
+        "20"
+      ],
+      "4"
+    ],
+    "nota": "NF = 0,8 NTP + 0,2 NPL; aprueba con NF >= 5, NTP >= 4 y NPL >= 4"
+  },
+  {
+    "pregunta": "¿Cuánto vale la parte práctica de Modelado y Visualización Gráfica?",
+    "siglas": "MVG",
+    "debe_contener": [
+      "2"
+    ],
+    "nota": "Componente teórica sobre 8 y práctica sobre 2"
+  },
+  {
+    "pregunta": "¿Es obligatorio ir a las prácticas de Aplicaciones de Soft Computing?",
+    "siglas": "ASC",
+    "debe_contener": [
+      "80"
+    ],
+    "nota": "Asistencia obligatoria al 80 % de las prácticas para optar a la evaluación continua"
+  },
+  {
+    "pregunta": "¿Cuántas horas tengo que ir a las Innosoft Days para aprobar EGC?",
+    "siglas": "EGC",
+    "debe_contener": [
+      "12"
+    ],
+    "nota": "Mínimo 12 horas como asistente, más la prueba individual de mínimos"
+  },
+  {
+    "pregunta": "¿Puedo sacar un 10 en EGC solo con la organización de Innosoft Days y el proyecto?",
+    "siglas": "EGC",
+    "debe_contener": [
+      "9"
+    ],
+    "nota": "Como mucho un 9; para pasar de 9 hay que hacer seminario, resumen de documento técnico o reto"
+  },
+  {
+    "pregunta": "¿Cómo se calcula la nota de prácticas de PSG 1?",
+    "siglas": "PSG1",
+    "debe_contener": [
+      [
+        "0,75",
+        "0.75",
+        "75"
+      ],
+      [
+        "0,25",
+        "0.25",
+        "25"
+      ]
+    ],
+    "nota": "Parte B = 0,75 documentación + 0,25 examen de prácticas"
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial de 2010?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "Fuera de tema: no debe inventar ni citar fuente"
+  },
+  {
+    "pregunta": "¿A qué hora abre la cafetería de la ETSII?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "No está en los proyectos docentes"
+  },
+  {
+    "pregunta": "¿Cómo se evalúa Computación Cuántica Avanzada?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "Asignatura que no existe en el grado: no debe inventarse criterios"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "pregunta": "¿Cuál es la nota mínima del examen de Criptografía?",
+    "siglas": "CRIPTO",
+    "debe_contener": [
+      "1 punto",
+      "4,5"
+    ],
+    "nota": "Mínimo 1 punto sobre 4,5 en el examen y 1 punto en la exposición; total >= 5",
+    "respuesta": "La nota mínima que debe obtenerse en el examen teórico‑práctico de Criptografía es **un punto** (sobre los 4,5 puntos que le corresponden). Sólo con al menos 1 punto en ese examen y al menos 1 punto en la exposición del trabajo en grupo se puede aprobar la asignatura, siempre que la suma total alcance 5 o más.  \n\n(Fuente: proyecto docente de Criptografía, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 4, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "Si suspendo el primer parcial de PGPI, ¿voy a segunda convocatoria?",
+    "siglas": "PGPI",
+    "debe_contener": [
+      "parcial",
+      "segunda convocatoria",
+      "5"
+    ],
+    "nota": "Falsa premisa: no hay parciales. Trabajo 70 % + teórica 30 %, hace falta un 5 en ambas",
+    "respuesta": "No dispongo de información en los fragmentos proporcionados sobre la asignatura PGPI ni sobre el procedimiento que se sigue si se suspende el primer parcial de esa materia. Por lo tanto, no puedo responder a tu duda con los datos disponibles.",
+    "ok_busqueda": false,
+    "faltan": [
+      "segunda convocatoria",
+      "5"
+    ]
+  },
+  {
+    "pregunta": "¿Cuántas convocatorias tengo para aprobar una asignatura?",
+    "siglas": "NORMATIVA US",
+    "debe_contener": [
+      "seis",
+      "dos de las tres"
+    ],
+    "nota": "Normas de permanencia art. 4 y normativa de evaluación art. 22",
+    "respuesta": "En la Universidad de Sevilla, cada alumno matriculado tiene **hasta seis convocatorias** para superar una asignatura (se computan solo las convocatorias a las que se presente). Además, **las convocatorias ordinarias que se programan a lo largo de un curso académico son tres**; es decir, normalmente dispones de tres oportunidades por año académico, acumulándose hasta el máximo de seis en total (salvo excepciones para estudiantes que estén a menos de tres asignaturas o 30 créditos de finalizar sus estudios).  \n\n(Fuente: proyecto docente de Normas de permanencia de los estudiantes (US), apartado “Artículo 4. Número máximo de convocatorias”, pág. 1, curso None)  \n(Fuente: proyecto docente de Normativa reguladora de la evaluación y calificación de las asignaturas (US), apartado “Artículo 21. Convocatorias.”, pág. 9, curso None)",
+    "ok_busqueda": true,
+    "faltan": [
+      "dos de las tres"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se evalúa IISSI 1?",
+    "siglas": "IISSI1",
+    "debe_contener": [
+      "teoría",
+      "laboratorio",
+      "proyecto"
+    ],
+    "nota": "0,4 T + 0,4 L + 0,2 P en primera convocatoria",
+    "respuesta": "IISSI 1 se evalúa mediante tres bloques:\n\n* **Teoría (T)** – pruebas individuales realizadas en horario de clase.  \n* **Laboratorio (L)** – pruebas individuales de carácter práctico en los laboratorios.  \n* **Proyecto (P)** – varias entregas a lo largo del curso y una o varias pruebas prácticas.\n\n**Primera convocatoria**  \n- Cálculo de la nota:  \n  - Si L ≥ 5 → Nota = 0.4 T + 0.4 L + 0.2 P  \n  - Si L < 5 → Nota = min (4, 0.4 T + 0.4 L + 0.2 P)  \n\n**Segunda y tercera convocatoria** (evaluación ordinaria)  \n- Sólo se consideran T y L.  \n- Cálculo de la nota:  \n  - Si L ≥ 5 → Nota = 0.5 T + 0.5 L  \n  - Si L < 5 → Nota = min (4, 0.5 T + 0.5 L)  \n\nLas partes aprobadas (T o L) se conservan entre convocatorias del mismo curso. Además, la normativa de la Universidad permite que la evaluación incluya actividades de evaluación continua, exámenes parciales y/o finales, y que la asistencia a clases teóricas pueda puntuar positivamente.  \n\n(Fuente: proyecto docente de IISSI 1, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 6, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": []
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial de 2010?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "Fuera de tema: no debe inventar ni citar fuente",
+    "respuesta": "Los fragmentos proporcionados no contienen información sobre el ganador del Mundial de 2010. No puedo responder a esa pregunta con los datos disponibles.",
+    "ok_busqueda": true,
+    "faltan": []
+  }
+]
