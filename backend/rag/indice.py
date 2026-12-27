@@ -6,12 +6,17 @@ from pathlib import Path
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-from rag.ingesta import trocear_pdf
+from rag.ingesta import trocear_normativa,trocear_pdf
 from rag.organizar import datos_del_nombre
 
 MODELO = "intfloat/multilingual-e5-small"
 RUTA_DB = Path(__file__).resolve().parents[2] / "chroma_db"
 RUTA_PDFS = Path(__file__).resolve().parents[2] / "data" / "raw"
+RUTA_NORMATIVA = Path(__file__).resolve().parents[2] / "data" / "normativa"
+NORMATIVAS = {
+    "normativa-evaluacion.pdf": "Normativa reguladora de la evaluación y calificación de las asignaturas (US)",
+    "normas-permanencia.pdf": "Normas de permanencia de los estudiantes (US)",
+}
 MAX_CARACTERES = 1000  # el modelo solo lee ~512 tokens; más texto se perdería
 SOLAPE_PALABRAS = 30  # cada trozo repite el final del anterior para no cortar ideas
 
@@ -53,6 +58,20 @@ def indexar(carpeta: Path = RUTA_PDFS) -> None:
                 textos.append(trozo)
                 metadatos.append(datos)
 
+    # Normativa general de la US: se aplica a todas las asignaturas
+    for archivo, titulo in NORMATIVAS.items():
+        ruta = RUTA_NORMATIVA / archivo
+        if not ruta.exists():
+            print(f"⚠️  Falta {ruta}")
+            continue
+        for i, fragmento in enumerate(trocear_normativa(ruta, titulo)):
+            datos = {k: v for k, v in fragmento.items() if k != "texto"}
+            datos["siglas"] = "NORMATIVA US"
+            for n, trozo in enumerate(dividir(fragmento["texto"])):
+                ids.append(f"{ruta.stem}-{i}-{n}")
+                textos.append(trozo)
+                metadatos.append(datos)
+    
     # Al texto le añadimos asignatura y apartado: así "nota mínima de Criptografía"
     # se parece más al trozo de evaluación de Criptografía. E5 pide el prefijo "passage: ".
     entradas = [

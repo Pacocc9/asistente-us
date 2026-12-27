@@ -10,6 +10,7 @@ __pycache__/
 # Datos
 data/raw/*
 !data/raw/.gitkeep
+data/normativa/*.pdf
 chroma_db/
 
 # Node
