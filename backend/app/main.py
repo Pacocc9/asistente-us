@@ -5,7 +5,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from rag.indice import modelo
+from rag.indice import modelo, asignaturas
 from rag.responder import responder
 
 
@@ -27,7 +27,13 @@ app.add_middleware(
 
 
 class Pregunta(BaseModel):
-    pregunta: str = Field(min_length=3, max_length=500, examples=["¿Cómo se evalúa IISSI 1?"])
+    pregunta: str = Field(min_length=3, max_length=500, examples=["¿Cómo se evalúa?"])
+    siglas: str | None = Field(default=None, examples=["IISSI1"])  # asignatura elegida en el selector
+
+
+class Asignatura(BaseModel):
+    siglas: str
+    asignatura: str
 
 
 class Fuente(BaseModel):
@@ -47,11 +53,16 @@ class Respuesta(BaseModel):
 def salud() -> dict:
     return {"estado": "ok"}
 
+@app.get("/asignaturas", response_model=list[Asignatura])
+def listar_asignaturas() -> list[dict]:
+    return asignaturas()
 
 @app.post("/preguntar", response_model=Respuesta)
 def preguntar(datos: Pregunta) -> Respuesta:
+    if datos.siglas and datos.siglas not in {a["siglas"] for a in asignaturas()}:
+        raise HTTPException(status_code=422, detail=f"Asignatura desconocida: {datos.siglas}")
     try:
-        texto, fragmentos = responder(datos.pregunta)
+        texto, fragmentos = responder(datos.pregunta, siglas=datos.siglas)
     except Exception as error:  # por ejemplo, Groq caído o sin cuota
         raise HTTPException(status_code=503, detail=f"No se pudo generar la respuesta: {error}")
 

@@ -32,6 +32,8 @@ export default function App() {
   const [mensajes, setMensajes] = useState([]); // {rol: "usuario" | "asistente" | "error", texto, fuentes}
   const [pregunta, setPregunta] = useState("");
   const [cargando, setCargando] = useState(false);
+  const [asignaturas, setAsignaturas] = useState([]); // [{siglas, asignatura}] para el selector
+  const [siglas, setSiglas] = useState(""); // "" = todas las asignaturas
   const final = useRef(null);
 
   // Baja al último mensaje cada vez que llega uno nuevo
@@ -39,17 +41,25 @@ export default function App() {
     final.current?.scrollIntoView({ behavior: "smooth" });
   }, [mensajes, cargando]);
 
+  // Al abrir la página pedimos la lista de asignaturas una sola vez ([] = sin dependencias)
+  useEffect(() => {
+    fetch(`${API}/asignaturas`)
+      .then((res) => res.json())
+      .then(setAsignaturas)
+      .catch(() => setAsignaturas([])); // sin API el selector queda solo con "Todas"
+  }, []);
+
   async function enviar(texto) {
     const q = texto.trim();
     if (q.length < 3 || cargando) return;
-    setMensajes((m) => [...m, { rol: "usuario", texto: q }]);
+    setMensajes((m) => [...m, { rol: "usuario", texto: q, siglas }]);
     setPregunta("");
     setCargando(true);
     try {
       const res = await fetch(`${API}/preguntar`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ pregunta: q }),
+        body: JSON.stringify({ pregunta: q, siglas: siglas || null }),
       });
       if (!res.ok) throw new Error(`El servidor respondió ${res.status}`);
       const datos = await res.json();
@@ -71,7 +81,7 @@ export default function App() {
       <main className="chat">
         {mensajes.length === 0 && (
           <div className="bienvenida">
-            <p>Pregúntame por la evaluación de una asignatura. Si nombras sus siglas, la respuesta será más precisa.</p>
+            <p>Pregúntame por la evaluación de una asignatura. Elígela abajo o nombra sus siglas en la pregunta.</p>
             {EJEMPLOS.map((e) => (
               <button key={e} className="ejemplo" onClick={() => enviar(e)}>{e}</button>
             ))}
@@ -86,7 +96,10 @@ export default function App() {
                 <Fuentes fuentes={m.fuentes} />
               </>
             ) : (
-              <p>{m.texto}</p>
+              <>
+                {m.siglas && <span className="etiqueta">{m.siglas}</span>}
+                <p>{m.texto}</p>
+              </>
             )}
           </div>
         ))}
@@ -96,6 +109,17 @@ export default function App() {
       </main>
 
       <form className="entrada" onSubmit={(e) => { e.preventDefault(); enviar(pregunta); }}>
+        <select
+          value={siglas}
+          onChange={(e) => setSiglas(e.target.value)}
+          disabled={cargando}
+          title="Asignatura sobre la que preguntas"
+        >
+          <option value="">Todas las asignaturas</option>
+          {asignaturas.map((a) => (
+            <option key={a.siglas} value={a.siglas}>{a.siglas} · {a.asignatura}</option>
+          ))}
+        </select>
         <input
           value={pregunta}
           onChange={(e) => setPregunta(e.target.value)}

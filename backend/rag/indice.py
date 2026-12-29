@@ -118,10 +118,21 @@ def asignaturas_en(pregunta: str) -> list[str]:
     q = normalizar(pregunta)
     return sorted({siglas for patron, siglas in catalogo().items() if re.search(patron, q)})
 
+@cache
+def asignaturas() -> list[dict]:
+    """Asignaturas indexadas (sin la normativa), ordenadas por nombre: para el selector de la web."""
+    nombres = {}
+    for meta in coleccion().get(include=["metadatas"])["metadatas"]:
+        siglas = meta.get("siglas")
+        if siglas and siglas != "NORMATIVA US":
+            nombres[siglas] = meta["asignatura"]
+    return sorted(
+        ({"siglas": s, "asignatura": a} for s, a in nombres.items()),
+        key=lambda x: normalizar(x["asignatura"]),
+    )
 
-def buscar(pregunta: str, k: int = 4, k_normativa: int = 4) -> list[dict]:
+def buscar(pregunta: str, k: int = 4, k_normativa: int = 4, siglas: str | None = None) -> list[dict]:
     """Busca k trozos de proyectos docentes y, aparte, k_normativa trozos de la normativa.
-
     Se busca por separado porque, si no, los trozos de 45 asignaturas que hablan de
     convocatorias tapan a los pocos trozos de la normativa general. Si la pregunta
     nombra una asignatura, solo se buscan trozos de esa asignatura.
@@ -137,7 +148,7 @@ def buscar(pregunta: str, k: int = 4, k_normativa: int = 4) -> list[dict]:
             )
         ]
 
-    nombradas = asignaturas_en(pregunta)
+    nombradas = [siglas] if siglas else asignaturas_en(pregunta)
     if nombradas:
         # Con el filtro solo compiten trozos de esa asignatura: pedimos más para no
         # perder el que tiene el dato (por ejemplo, el final de un apartado largo).
