@@ -20,5 +20,5 @@ jobs:
           cache-dependency-path: backend/requirements.txt
       # PyTorch solo para CPU: la versión normal trae CUDA (unos 2 GB) y el CI tardaría mucho más
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - run: pip install pytest
-      - run: pytest
+      - run: pip install -r requirements.txt
+      - run: pytest -v
