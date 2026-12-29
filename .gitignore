@@ -11,7 +11,6 @@ __pycache__/
 data/raw/*
 !data/raw/.gitkeep
 data/normativa/*.pdf
-chroma_db/
 
 # Node
 node_modules/

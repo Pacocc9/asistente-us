@@ -2,7 +2,9 @@ fastapi
 uvicorn[standard]
 requests
 pymupdf
-sentence-transformers
+onnxruntime
+sentencepiece
+huggingface_hub
 chromadb
 groq
 python-dotenv

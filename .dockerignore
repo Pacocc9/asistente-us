@@ -1,0 +1,13 @@
+# Contexto de la imagen del backend (raíz del repo): solo hace falta backend/ y chroma_db/
+.git
+.github
+.env
+data
+frontend
+deploy
+backend/.venv
+backend/tests
+backend/evaluacion
+backend/experimentos
+**/__pycache__
+**/.pytest_cache

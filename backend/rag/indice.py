@@ -6,12 +6,10 @@ from functools import cache
 from pathlib import Path
 
 import chromadb
-from sentence_transformers import SentenceTransformer
 
-from rag.ingesta import trocear_normativa, trocear_pdf
+from rag.embeddings import Embeddings
 from rag.organizar import datos_del_nombre
 
-MODELO = "intfloat/multilingual-e5-small"
 RUTA_DB = Path(__file__).resolve().parents[2] / "chroma_db"
 RUTA_PDFS = Path(__file__).resolve().parents[2] / "data" / "raw"
 RUTA_NORMATIVA = Path(__file__).resolve().parents[2] / "data" / "normativa"
@@ -24,8 +22,8 @@ SOLAPE_PALABRAS = 30  # cada trozo repite el final del anterior para no cortar i
 
 
 @cache
-def modelo() -> SentenceTransformer:
-    return SentenceTransformer(MODELO)
+def modelo() -> Embeddings:
+    return Embeddings()
 
 
 def coleccion():
@@ -49,6 +47,8 @@ def dividir(texto: str) -> list[str]:
 
 
 def indexar(carpeta: Path = RUTA_PDFS) -> None:
+        # Se importa aquí y no arriba: la API no indexa, y así no carga PyMuPDF (~30 MB de RAM)
+    from rag.ingesta import trocear_normativa, trocear_pdf
     ids, textos, metadatos = [], [], []
     for pdf in sorted(carpeta.glob("*.pdf")):
         for i, fragmento in enumerate(trocear_pdf(pdf)):
@@ -131,7 +131,7 @@ def asignaturas() -> list[dict]:
         key=lambda x: normalizar(x["asignatura"]),
     )
 
-def buscar(pregunta: str, k: int = 4, k_normativa: int = 4, siglas: str | None = None) -> list[dict]:
+def buscar(pregunta: str, k: int = 4, k_normativa: int = 6, siglas: str | None = None) -> list[dict]:
     """Busca k trozos de proyectos docentes y, aparte, k_normativa trozos de la normativa.
     Se busca por separado porque, si no, los trozos de 45 asignaturas que hablan de
     convocatorias tapan a los pocos trozos de la normativa general. Si la pregunta
