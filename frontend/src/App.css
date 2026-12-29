@@ -35,6 +35,14 @@ header p { margin: 4px 0 0; color: #666; font-size: 0.9rem; }
 .fuentes ul { margin: 6px 0 0; padding-left: 18px; }
 
 .entrada { display: flex; gap: 8px; padding: 12px 0; border-top: 1px solid #e5e5e5; }
+.entrada select {
+  width: 200px; padding: 10px; border: 1px solid #ccc; border-radius: 20px;
+  font-size: 0.9rem; background: white; text-overflow: ellipsis;
+}
+.etiqueta {
+  display: inline-block; font-size: 0.7rem; font-weight: 600; padding: 1px 8px;
+  border-radius: 10px; background: rgba(255, 255, 255, 0.25);
+}
 .entrada input { flex: 1; padding: 10px 14px; border: 1px solid #ccc; border-radius: 20px; font-size: 1rem; }
 .entrada button {
   padding: 10px 20px; border: none; border-radius: 20px;

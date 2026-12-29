@@ -24,8 +24,14 @@ def construir_contexto(fragmentos: list[dict]) -> str:
     )
 
 
-def responder(pregunta: str, llm: ModeloLenguaje | None = None, k: int = 5) -> tuple[str, list[dict]]:
-    fragmentos = buscar(pregunta, k)
+def responder(
+    pregunta: str, llm: ModeloLenguaje | None = None, k: int = 5, siglas: str | None = None
+) -> tuple[str, list[dict]]:
+    fragmentos = buscar(pregunta, k, siglas=siglas)
+    # Si la asignatura viene del selector, la pregunta puede no nombrarla ("¿cómo se evalúa?"):
+    # se la decimos al modelo para que sepa de qué asignatura hablar.
+    if siglas:
+        pregunta = f"[Asignatura: {siglas}] {pregunta}"
     usuario = f"Fragmentos:\n\n{construir_contexto(fragmentos)}\n\nPregunta: {pregunta}"
     llm = llm or GroqLLM()
     return llm.generar(SISTEMA, usuario), fragmentos
