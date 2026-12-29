@@ -1,0 +1,615 @@
+[
+  {
+    "pregunta": "¿Cuál es la nota mínima del examen de Criptografía?",
+    "siglas": "CRIPTO",
+    "debe_contener": [
+      [
+        "1 punto",
+        "un punto"
+      ],
+      "4,5"
+    ],
+    "nota": "Mínimo 1 punto sobre 4,5 en el examen y 1 punto en la exposición; total >= 5",
+    "respuesta": "En la asignatura de Criptografía el examen teórico‑práctico está valorado sobre 10 puntos, pero para que la nota final sea válida el alumno debe obtener **al menos 1 punto** en ese examen (además de al menos 1 punto en la exposición del trabajo en grupo).  \n\n(Fuente: proyecto docente de Criptografía, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 4, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [
+      "4,5"
+    ],
+    "fragmentos": [
+      "CRIPTO · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "CRIPTO · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "CRIPTO · Sistemas y criterios de evaluación y calificación · p.3",
+      "CRIPTO · Bibliografía recomendada · p.5",
+      "CRIPTO · Relación detallada y ordenación temporal de los contenidos · p.3",
+      "CRIPTO · Datos básicos de la asignatura · p.1",
+      "CRIPTO · Tribunales específicos de evaluación y apelación · p.4",
+      "CRIPTO · Metodología de enseñanza-aprendizaje · p.3",
+      "NORMATIVA US · Artículo 19. Desarrollo de los exámenes. · p.9",
+      "NORMATIVA US · Artículo 4. Número máximo de convocatorias · p.1",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 4. Principios generales. · p.4"
+    ]
+  },
+  {
+    "pregunta": "Si suspendo el primer parcial de PGPI, ¿voy a segunda convocatoria?",
+    "siglas": "PGPI",
+    "debe_contener": [
+      "parcial",
+      "segunda convocatoria",
+      "5"
+    ],
+    "nota": "Falsa premisa: no hay parciales. Trabajo 70 % + teórica 30 %, hace falta un 5 en ambas",
+    "respuesta": "En la asignatura **Planificación y Gestión de Proyectos Informáticos (PGPI)** no se habla de “primer parcial”, sino de una **primera convocatoria** basada en evaluación continua (Trabajo Práctico en grupo y prueba Teórica individual).  \n\nPara aprobar es necesario obtener al menos **5 puntos** tanto en el PRÁCTICO como en el TEÓRICO; si no se cumple este requisito, la calificación final se determina con la media ponderada y, en caso de no superar la asignatura, el estudiante debe presentarse a la **segunda convocatoria**, que consiste en un examen teórico calificado entre 0 y 10 puntos.  \n\nPor lo tanto, si no alcanzas la nota mínima en la primera convocatoria, pasarás a la segunda convocatoria.  \n\n(Fuente: proyecto docente de PGPI, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "PGPI · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "PGPI · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "PGPI · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "PGPI · Sistemas y criterios de evaluación y calificación · p.4",
+      "PGPI · Información adicional · p.7",
+      "PGPI · Tribunales específicos de evaluación y apelación · p.5",
+      "PGPI · Metodología de enseñanza-aprendizaje · p.4",
+      "PGPI · Relación detallada y ordenación temporal de los contenidos · p.3",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 22. Derecho a presentarse a las convocatorias. · p.9"
+    ]
+  },
+  {
+    "pregunta": "¿Cuántas convocatorias tengo para aprobar una asignatura?",
+    "siglas": "NORMATIVA US",
+    "debe_contener": [
+      [
+        "seis",
+        "6"
+      ],
+      [
+        "dos de las tres",
+        "dos de esas tres",
+        "2 de las 3",
+        "dos convocatorias"
+      ]
+    ],
+    "nota": "Normas de permanencia art. 4 y normativa de evaluación art. 22",
+    "respuesta": "En la normativa general de la Universidad de Sevilla se establecen dos límites:\n\n* **Máximo total de convocatorias:** cada alumno dispone de **seis convocatorias** para superar una asignatura (solo se cuentan las en las que se presente).  \n* **Convocatorias ordinarias por curso académico:** en cada año académico hay **tres convocatorias ordinarias** (las fechas se fijan en el calendario académico).\n\nPor tanto, puedes presentarte a un máximo de seis oportunidades a lo largo de tu trayectoria, repartidas en tres convocatorias ordinarias cada año.  \n\n(Fuente: Normas de permanencia de los estudiantes (US), Artículo 4, pág. 1; Normativa reguladora de la evaluación y calificación de las asignaturas (US), Artículo 21, pág. 9).",
+    "ok_busqueda": true,
+    "faltan": [
+      [
+        "dos de las tres",
+        "dos de esas tres",
+        "2 de las 3",
+        "dos convocatorias"
+      ]
+    ],
+    "fragmentos": [
+      "MD · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "IMD · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "CBD · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "MSN · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "NORMATIVA US · Artículo 4. Número máximo de convocatorias · p.1",
+      "NORMATIVA US · Artículo 21. Convocatorias. · p.9",
+      "NORMATIVA US · Artículo 8. Aprobado por curso. · p.5",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se evalúa IISSI 1?",
+    "siglas": "IISSI1",
+    "debe_contener": [
+      "teoría",
+      "laboratorio",
+      "proyecto"
+    ],
+    "nota": "0,4 T + 0,4 L + 0,2 P en primera convocatoria",
+    "respuesta": "En IISSI 1 la evaluación se divide en tres bloques:\n\n* **Teoría (T)** – pruebas individuales en horario de clase.  \n* **Laboratorio (L)** – pruebas individuales en horario de clase.  \n* **Proyecto (P)** – varias entregas a lo largo del curso y pruebas prácticas en los laboratorios.\n\n**Primera convocatoria (evaluación por curso)**  \n- Si la nota de Laboratorio es ≥ 5: Nota = 0.4 T + 0.4 L + 0.2 P.  \n- Si L < 5: Nota = min (4, 0.4 T + 0.4 L + 0.2 P).  \n\n**Segunda y tercera convocatoria (evaluación ordinaria)**  \n- Sólo se consideran T y L.  \n- Si L ≥ 5: Nota = 0.5 T + 0.5 L.  \n- Si L < 5: Nota = min (4, 0.5 T + 0.5 L).  \n\nLas partes aprobadas (T o L) se conservan entre convocatorias del mismo curso. Además, la asistencia a clases prácticas, a proyectos, a laboratorios y a seminarios es obligatoria.  \n\n(Fuente: proyecto docente de IISSI1, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 6, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "IISSI1 · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "IISSI1 · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "IISSI1 · Tribunales específicos de evaluación y apelación · p.6",
+      "IISSI1 · Sistemas y criterios de evaluación y calificación · p.5",
+      "IISSI1 · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "IISSI1 · Objetivos y resultados del aprendizaje · p.1",
+      "IISSI1 · Calendario de exámenes · p.5",
+      "IISSI1 · Horarios del grupo del proyecto docente · p.5",
+      "NORMATIVA US · Artículo 5. Estudiantes con necesidades académicas especiales · p.1",
+      "NORMATIVA US · Artículo 1. Objeto. · p.3",
+      "NORMATIVA US · Artículo 6. Sistemas de evaluación. · p.4",
+      "NORMATIVA US · Artículo 8. Aprobado por curso. · p.5"
+    ]
+  },
+  {
+    "pregunta": "¿Qué nota mínima necesito en teoría y en laboratorio para aprobar SO?",
+    "siglas": "SO",
+    "debe_contener": [
+      "5",
+      "4"
+    ],
+    "nota": "Mínimo 5 en ambas; nota = (T + 3L)/4; si una no está aprobada, la nota es como máximo 4",
+    "respuesta": "Para aprobar la asignatura **Sistemas Operativos** necesitas obtener, como mínimo, una nota de **5** tanto en la parte de teoría como en la de laboratorio. Si alguna de las dos partes está por debajo de 5, la nota final se limitará al valor más bajo entre la media ponderada y 4.  \n\n(Fuente: proyecto docente de Sistemas Operativos, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 6, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "SO · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "SO · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "SO · Metodología de enseñanza-aprendizaje · p.5",
+      "SO · Relación detallada y ordenación temporal de los contenidos · p.3",
+      "SO · Sistemas y criterios de evaluación y calificación · p.5",
+      "SO · Objetivos y resultados del aprendizaje · p.1",
+      "SO · Objetivos y resultados del aprendizaje · p.1",
+      "SO · Datos básicos de la asignatura · p.1",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 6. Sistemas de evaluación. · p.4",
+      "NORMATIVA US · Artículo 5. Continuidad excepcional de los estudios en otra titulación · p.2",
+      "NORMATIVA US · Artículo 4. Número máximo de convocatorias · p.1"
+    ]
+  },
+  {
+    "pregunta": "Si apruebo el laboratorio de Sistemas Operativos y suspendo la teoría, ¿se me guarda la nota?",
+    "siglas": "SO",
+    "debe_contener": [
+      [
+        "tres convocatorias",
+        "3 convocatorias",
+        "las convocatorias oficiales del curso"
+      ]
+    ],
+    "nota": "La nota de cualquier parte se conserva para las tres convocatorias oficiales del curso",
+    "respuesta": "Sí, la nota que obtengas en la parte de laboratorio se conservará durante las tres convocatorias oficiales del curso académico, aun cuando la teoría esté suspendida. (Fuente: proyecto docente de Sistemas Operativos, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 6, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "SO · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "SO · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "SO · Relación detallada y ordenación temporal de los contenidos · p.3",
+      "SO · Metodología de enseñanza-aprendizaje · p.5",
+      "SO · Contenidos o bloques temáticos · p.2",
+      "SO · Datos básicos de la asignatura · p.1",
+      "SO · Objetivos y resultados del aprendizaje · p.1",
+      "SO · Sistemas y criterios de evaluación y calificación · p.5",
+      "NORMATIVA US · Artículo 6. Sistemas de evaluación. · p.4",
+      "NORMATIVA US · Artículo 31. Conservación de documentos3. · p.12",
+      "NORMATIVA US · Artículo 6. Continuidad excepcional de los estudios en la misma titulación · p.2",
+      "NORMATIVA US · Artículo 7. Informe al Consejo Social · p.2"
+    ]
+  },
+  {
+    "pregunta": "¿Cuánto vale la prueba final de Arquitectura de Computadores?",
+    "siglas": "AC",
+    "debe_contener": [
+      "7"
+    ],
+    "nota": "Pruebas 1-3 de laboratorio de 0 a 1 punto; prueba 4 final de 0 a 7; aprueba con suma >= 5",
+    "respuesta": "La prueba final (prueba 4) se califica con una nota entre 0 y 7 puntos, y su puntuación se suma a la de las tres pruebas anteriores para obtener la nota final. (Fuente: proyecto docente de Arquitectura de Computadores, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 6, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "AC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "AC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "AC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "AC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "AC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "AC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "AC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "AC · Objetivos y resultados del aprendizaje · p.1",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 29. Rendimiento académico global. · p.11",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 27. Calificaciones definitivas. · p.11"
+    ]
+  },
+  {
+    "pregunta": "¿Qué nota mínima necesito en cada parte de AISS?",
+    "siglas": "AISS",
+    "debe_contener": [
+      "4"
+    ],
+    "nota": "Proyectos 60 % y teoría 40 %; mínimo 4 sobre 10 en cada parte",
+    "respuesta": "Para aprobar la asignatura **Arquitectura e Integración de Sistemas Software (AISS)** debes obtener como mínimo **una nota de 4 / 10** tanto en la parte teórica (que representa el 40 % de la nota final) como en la parte de proyectos (que representa el 60 % de la nota final).  \n\n(Fuente: proyecto docente de Arquitectura e Integración de Sistemas Software, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "AISS · Sistemas y criterios de evaluación y calificación · p.4",
+      "AISS · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "AISS · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "AISS · Objetivos y resultados del aprendizaje · p.1",
+      "AISS · Objetivos y resultados del aprendizaje · p.1",
+      "AISS · Relación detallada y ordenación temporal de los contenidos · p.3",
+      "AISS · Datos básicos de la asignatura · p.1",
+      "AISS · Información adicional · p.6",
+      "NORMATIVA US · Artículo 4. Número máximo de convocatorias · p.1",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 5. Estudiantes con necesidades académicas especiales · p.1",
+      "NORMATIVA US · Artículo 6. Sistemas de evaluación. · p.4"
+    ]
+  },
+  {
+    "pregunta": "En Ingeniería de Requisitos, ¿qué pasa si suspendo el proyecto tutorado?",
+    "siglas": "IR",
+    "debe_contener": [
+      "4"
+    ],
+    "nota": "Si P < 5, C = min(4, B): la nota queda en como máximo un 4",
+    "respuesta": "Si el proyecto tutorado (P) obtiene una nota inferior a 5, la calificación final de la evaluación continua se calcula como **C = min(4, B)**, donde B es la nota base (0,6 × P + 0,4 × T). Por tanto, aunque el resto de componentes (teoría T y prototipo F) tengan notas altas, la nota final no podrá superar el 4 y la asignatura se considerará suspendida (para aprobar se necesita C ≥ 5).\n\nAdemás, el proyecto tutorado, al igual que el prototipo funcional y la teoría, **puede aprobarse por separado**. Si suspendes el proyecto tutorado, podrás volver a presentarlo en la 2.ª o 3.ª convocatoria oficial del mismo curso académico, sin tener que volver a evaluar las partes que ya hayas aprobado (por ejemplo, teoría o prototipo).  \n\nEn resumen: suspender el proyecto tutorado limita la nota final a un máximo de 4 y obliga a recuperarlo en la siguiente convocatoria, manteniendo los demás componentes aprobados.  \n\n(Fuente: proyecto docente de Ingeniería de Requisitos, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Metodología de enseñanza-aprendizaje · p.4",
+      "IR · Datos básicos de la asignatura · p.1",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Sistemas y criterios de evaluación y calificación · p.4",
+      "IR · Objetivos y resultados del aprendizaje · p.1",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 12. Conservación de las calificaciones de actividades de evaluación continua. · p.7",
+      "NORMATIVA US · Artículo 4. Número máximo de convocatorias · p.1"
+    ]
+  },
+  {
+    "pregunta": "¿Cuántos puntos puede sumar el portfolio de actividades extra en IR?",
+    "siglas": "IR",
+    "debe_contener": [
+      "2"
+    ],
+    "nota": "El valor máximo de X es 2",
+    "respuesta": "El portfolio de actividades extra (X) puede aportar como máximo 2 puntos a la calificación. (Fuente: proyecto docente de Ingeniería de Requisitos, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Sistemas y criterios de evaluación y calificación · p.4",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "IR · Metodología de enseñanza-aprendizaje · p.4",
+      "IR · Datos básicos de la asignatura · p.1",
+      "IR · Información adicional · p.8",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 12. Conservación de las calificaciones de actividades de evaluación continua. · p.7",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 11. Actividades de evaluación continua. · p.6"
+    ]
+  },
+  {
+    "pregunta": "En MSN, ¿cuánto vale el control teórico y el de laboratorio?",
+    "siglas": "MSN",
+    "debe_contener": [
+      "7",
+      "3"
+    ],
+    "nota": "Teórico máximo 7 puntos y laboratorio máximo 3; aprueba si la suma >= 5",
+    "respuesta": "En la asignatura **Modelado y Simulación Numérica (MSN)** el control teórico tiene un valor máximo de **7 puntos** y el control de laboratorio un valor máximo de **3 puntos**. (Fuente: proyecto docente de Modelado y Simulación Numérica, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "MSN · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "MSN · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "MSN · Objetivos y resultados del aprendizaje · p.1",
+      "MSN · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "MSN · Objetivos y resultados del aprendizaje · p.1",
+      "MSN · Contenidos o bloques temáticos · p.3",
+      "MSN · Relación detallada y ordenación temporal de los contenidos · p.3",
+      "MSN · Sistemas y criterios de evaluación y calificación · p.4",
+      "NORMATIVA US · Artículo 11. Actividades de evaluación continua. · p.6",
+      "NORMATIVA US · Artículo 6. Sistemas de evaluación. · p.4",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9"
+    ]
+  },
+  {
+    "pregunta": "Si apruebo un control de MSN en la evaluación alternativa, ¿se me guarda para la segunda convocatoria?",
+    "siglas": "MSN",
+    "debe_contener": [
+      [
+        "no se tienen en cuenta",
+        "no se tendra en cuenta",
+        "no se guarda",
+        "unico examen",
+        "examen unico"
+      ]
+    ],
+    "nota": "Solo se conserva para la primera convocatoria; en 2ª y 3ª hay un único examen de 10 puntos",
+    "respuesta": "Sí. Si apruebas uno de los controles (teórico – máx. 7 puntos – o de laboratorio – máx. 3 puntos) del Sistema de Evaluación A, esa calificación se conserva y solo tendrás que aprobar el control que no hayas superado; la nota final será la suma de ambas calificaciones (deben ser ≥ 5 puntos).  \n\nNo obstante, si decides renunciar a la nota obtenida y presentarte al examen de la segunda (o tercera) convocatoria oficial, entonces **no se tendrán en cuenta** las calificaciones del Sistema A; el examen único de la convocatoria vale hasta 10 puntos y para aprobar necesitas al menos 5 puntos.  \n\n(Fuente: proyecto docente de Modelado y Simulación Numérica, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "MSN · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "MSN · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "MSN · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "MSN · Sistemas y criterios de evaluación y calificación · p.4",
+      "MSN · Objetivos y resultados del aprendizaje · p.1",
+      "MSN · Objetivos y resultados del aprendizaje · p.1",
+      "MSN · Datos básicos de la asignatura · p.1",
+      "MSN · Tribunales específicos de evaluación y apelación · p.5",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 10. Tribunales específicos de evaluación. · p.5",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 8. Aprobado por curso. · p.5"
+    ]
+  },
+  {
+    "pregunta": "¿Cuál es la nota mínima de teoría en Procesamiento de Señales Multimedia?",
+    "siglas": "PSM",
+    "debe_contener": [
+      "3"
+    ],
+    "nota": "Mínimos de 3 en teoría y en laboratorio; pesos 0,75 teoría y 0,25 laboratorio",
+    "respuesta": "La nota mínima que debes obtener en la parte teórica es **3**. (Fuente: proyecto docente de Procesamiento de Señales Multimedia, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 6, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "PSM · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "PSM · Sistemas y criterios de evaluación y calificación · p.3",
+      "PSM · Objetivos y resultados del aprendizaje · p.1",
+      "PSM · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "PSM · Metodología de enseñanza-aprendizaje · p.5",
+      "PSM · Datos básicos de la asignatura · p.1",
+      "PSM · Contenidos o bloques temáticos · p.2",
+      "PSM · Metodología de enseñanza-aprendizaje · p.5",
+      "NORMATIVA US · Artículo 10. Tribunales específicos de evaluación. · p.5",
+      "NORMATIVA US · Artículo 4. Principios generales. · p.4",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 10. Tribunales específicos de evaluación. · p.5"
+    ]
+  },
+  {
+    "pregunta": "¿Qué necesito para poder ir por evaluación alternativa en PSM?",
+    "siglas": "PSM",
+    "debe_contener": [
+      "80"
+    ],
+    "nota": "Asistir al 80 % o más de los laboratorios con aprovechamiento",
+    "respuesta": "Para poder optar a la **Evaluación Alternativa** en la asignatura **Procesamiento de Señales Multimedia (PSM)** debes cumplir los siguientes requisitos:\n\n1. **Estar en la primera convocatoria** de la asignatura.  \n2. **Asistir al ≥ 80 % de las sesiones de laboratorio** (por ejemplo, 5 de 6 sesiones o 4 de 5, según el número de prácticas que se imparta) y demostrar aprovechamiento suficiente.  \n3. Con esa asistencia tendrás derecho a ser evaluado mediante la modalidad alternativa, cuya nota final se calcula con los pesos **wt = 0.75** para la parte teórica y **wl = 0.25** para la parte de laboratorio, y se exige una **nota mínima de 3** tanto en teoría como en laboratorio.  \n\n(Fuente: proyecto docente de Procesamiento de Señales Multimedia, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 6, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "PSM · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "PSM · Sistemas y criterios de evaluación y calificación · p.3",
+      "PSM · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "PSM · Sistemas y criterios de evaluación y calificación · p.3",
+      "PSM · Metodología de enseñanza-aprendizaje · p.5",
+      "PSM · Sistemas y criterios de evaluación y calificación · p.3",
+      "PSM · Objetivos y resultados del aprendizaje · p.1",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "NORMATIVA US · Artículo 10. Tribunales específicos de evaluación. · p.5",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se calcula la nota final por curso de ASR?",
+    "siglas": "ASR",
+    "debe_contener": [
+      [
+        "0,8",
+        "0.8",
+        "80"
+      ],
+      [
+        "0,2",
+        "0.2",
+        "20"
+      ],
+      "4"
+    ],
+    "nota": "NF = 0,8 NTP + 0,2 NPL; aprueba con NF >= 5, NTP >= 4 y NPL >= 4",
+    "respuesta": "La nota final por curso se obtiene combinando la calificación de teoría y problemas (NTP) con la de prácticas de laboratorio (NPL) de la siguiente manera:\n\n**Nota Final (NF) = NTP × 0,8 + NPL × 0,2**\n\nPara que la asignatura se considere aprobada en evaluación continua es necesario que, además de obtener NF ≥ 5, se cumplan también los mínimos en cada componente: NTP ≥ 4 y NPL ≥ 4.  \n\n(Fuente: proyecto docente de Arquitectura y Servicios de Redes (ASR), apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "ASR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "ASR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "ASR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "ASR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "ASR · Sistemas y criterios de evaluación y calificación · p.4",
+      "ASR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "ASR · Metodología de enseñanza-aprendizaje · p.4",
+      "ASR · Datos básicos de la asignatura · p.1",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 29. Rendimiento académico global. · p.11",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13"
+    ]
+  },
+  {
+    "pregunta": "¿Cuánto vale la parte práctica de Modelado y Visualización Gráfica?",
+    "siglas": "MVG",
+    "debe_contener": [
+      "2"
+    ],
+    "nota": "Componente teórica sobre 8 y práctica sobre 2",
+    "respuesta": "La parte práctica de la asignatura vale **un máximo de 2 puntos**. Se divide en:\n\n* Prácticas de laboratorio con Sage → máximo **1,2 puntos**.  \n* Trabajo en grupo con Blender → máximo **1,0 punto**.\n\nPara superar la componente práctica es necesario obtener al menos **0,5 puntos** en la parte de Sage y que la suma de ambas partes sea **≥ 1**.  \n\n(Fuente: proyecto docente de Modelado y Visualización Gráfica, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 4, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "MVG · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "MVG · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "MVG · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "MVG · Relación detallada y ordenación temporal de los contenidos · p.2",
+      "MVG · Datos básicos de la asignatura · p.1",
+      "MVG · Contenidos o bloques temáticos · p.2",
+      "MVG · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "MVG · Bibliografía recomendada · p.6",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 31. Conservación de documentos3. · p.12",
+      "NORMATIVA US · Artículo 4. Principios generales. · p.4"
+    ]
+  },
+  {
+    "pregunta": "¿Es obligatorio ir a las prácticas de Aplicaciones de Soft Computing?",
+    "siglas": "ASC",
+    "debe_contener": [
+      "80"
+    ],
+    "nota": "Asistencia obligatoria al 80 % de las prácticas para optar a la evaluación continua",
+    "respuesta": "Sí, la asistencia a las prácticas de laboratorio es obligatoria: debes asistir al menos al 80 % de ellas (prácticas asociadas al Aula de Laboratorio) para poder optar a la evaluación continua de la asignatura. (Fuente: proyecto docente de Aplicaciones de Soft Computing, apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 6, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "ASC · Metodología de enseñanza-aprendizaje · p.5",
+      "ASC · Objetivos y resultados del aprendizaje · p.1",
+      "ASC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "ASC · Objetivos y resultados del aprendizaje · p.1",
+      "ASC · Relación detallada y ordenación temporal de los contenidos · p.4",
+      "ASC · Objetivos y resultados del aprendizaje · p.1",
+      "ASC · Datos básicos de la asignatura · p.1",
+      "ASC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "NORMATIVA US · Artículo 6. Sistemas de evaluación. · p.4",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 31. Conservación de documentos3. · p.12",
+      "NORMATIVA US · Artículo 35. Procedimiento del recurso de apelación. · p.13"
+    ]
+  },
+  {
+    "pregunta": "¿Cuántas horas tengo que ir a las Innosoft Days para aprobar EGC?",
+    "siglas": "EGC",
+    "debe_contener": [
+      "12"
+    ],
+    "nota": "Mínimo 12 horas como asistente, más la prueba individual de mínimos",
+    "respuesta": "Para obtener la calificación mínima (5 puntos) y aprobar la asignatura **Evolución y Gestión de la Configuración (EGC)** es necesario participar como asistente en las jornadas **Innosoft Days** durante, al menos, **12 horas**. Además, deberás aprobar la prueba individual de mínimos (teórica y práctica).  \n\n(Fuente: proyecto docente de Evolución y Gestión de la Configuración (EGC), apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 5, curso 2026‑27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "EGC · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "EGC · Relación detallada y ordenación temporal de los contenidos · p.2",
+      "EGC · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "EGC · Datos básicos de la asignatura · p.1",
+      "EGC · Sistemas y criterios de evaluación y calificación · p.4",
+      "EGC · Horarios del grupo del proyecto docente · p.5",
+      "IR · Datos básicos de la asignatura · p.1",
+      "IR · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "NORMATIVA US · Artículo 19. Desarrollo de los exámenes. · p.9",
+      "NORMATIVA US · Artículo 13. Exámenes parciales y finales. · p.7",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 35. Procedimiento del recurso de apelación. · p.13"
+    ]
+  },
+  {
+    "pregunta": "¿Puedo sacar un 10 en EGC solo con la organización de Innosoft Days y el proyecto?",
+    "siglas": "EGC",
+    "debe_contener": [
+      "9"
+    ],
+    "nota": "Como mucho un 9; para pasar de 9 hay que hacer seminario, resumen de documento técnico o reto",
+    "respuesta": "No. Para superar la asignatura en primera convocatoria necesitas primero la prueba individual y al menos 12 h de asistencia a las jornadas Innosoft Days (calificación base 5 puntos). Con la organización de Innosoft Days (máx. 2,5 puntos) y la realización del proyecto en grupo (máx. 2,5 puntos) puedes sumar, como máximo, 5 puntos más, llegando a 10 puntos teóricos.  \n\nSin embargo, el proyecto docente indica que “las notas pueden sumar hasta 10 entre los distintos ítems… Sin embargo, tendrá una nota final como mucho de 9. Si se quiere optar a una nota entre 9 y 10, entonces se deben hacer al menos una de las siguientes actividades… (presentar un seminario/taller, leer y presentar un documento técnico, resolver un reto)”. Por tanto, sin realizar alguna de esas actividades complementarias no puedes obtener una nota de 10; el máximo que podrías alcanzar sería 9.  \n\n(Fuente: proyecto docente de Evolución y Gestión de la Configuración, apartado “Sistemas y criterios de evaluación y calificación del grupo”, pág. 5, curso 2026‑27).",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "EGC · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "EGC · Relación detallada y ordenación temporal de los contenidos · p.2",
+      "EGC · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "EGC · Datos básicos de la asignatura · p.1",
+      "EGC · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "EGC · Horarios del grupo del proyecto docente · p.5",
+      "EGC · Sistemas y criterios de evaluación y calificación · p.4",
+      "EGC · Objetivos y resultados del aprendizaje · p.1",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 15. Exámenes comunes a todos los grupos. · p.7"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se calcula la nota de prácticas de PSG 1?",
+    "siglas": "PSG1",
+    "debe_contener": [
+      [
+        "0,75",
+        "0.75",
+        "75"
+      ],
+      [
+        "0,25",
+        "0.25",
+        "25"
+      ]
+    ],
+    "nota": "Parte B = 0,75 documentación + 0,25 examen de prácticas",
+    "respuesta": "La nota de prácticas (parte B) se obtiene combinando la documentación de las tres prácticas y el examen de prácticas:\n\n1. **Documentación de las prácticas**  \n   \\[\n   \\text{Calificación documentación}=0,3 \\times \\text{Práctica 1}+0,3 \\times \\text{Práctica 2}+0,4 \\times \\text{Práctica 3}\n   \\]\n\n2. **Nota final de la parte B**  \n   \\[\n   \\text{Calificación parte B}=0,75 \\times \\text{Calificación documentación}+0,25 \\times \\text{Calificación del examen de prácticas}\n   \\]\n\n(Se tiene en cuenta la asistencia a las clases de prácticas al valorar la documentación).  \n(Fuente: proyecto docente de Proceso Software y Gestión I (PSG1), apartado \"Sistemas y criterios de evaluación y calificación del grupo\", pág. 4, curso 2026-27)",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "PSG1 · Sistemas y criterios de evaluación y calificación del grupo · p.4",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 4. Número máximo de convocatorias · p.1",
+      "NORMATIVA US · Artículo 4. Número máximo de convocatorias · p.1"
+    ]
+  },
+  {
+    "pregunta": "¿Quién ganó el Mundial de 2010?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "Fuera de tema: no debe inventar ni citar fuente",
+    "respuesta": "No se encuentra la respuesta en los fragmentos proporcionados.",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "TIS · Información adicional · p.10",
+      "TIS · Bibliografía recomendada · p.8",
+      "AII · Información adicional · p.6",
+      "TIS · Tribunales específicos de evaluación y apelación · p.6",
+      "NORMATIVA US · Preámbulo · p.1",
+      "NORMATIVA US · Artículo 23. Sistema de calificaciones. · p.9",
+      "NORMATIVA US · Artículo 36. Recurso de alzada. · p.13",
+      "NORMATIVA US · Artículo 29. Rendimiento académico global · p.2"
+    ]
+  },
+  {
+    "pregunta": "¿A qué hora abre la cafetería de la ETSII?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "No está en los proyectos docentes",
+    "respuesta": "No dispongo de información sobre el horario de apertura de la cafetería de la ETSII en los fragmentos proporcionados.",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "IISSI2 · Horarios del grupo del proyecto docente · p.6",
+      "IISSI2 · Tribunales específicos de evaluación y apelación · p.6",
+      "AII · Horarios del grupo del proyecto docente · p.4",
+      "TIS · Bibliografía recomendada · p.8",
+      "NORMATIVA US · Artículo 17. Cambio de la fecha de evaluación en casos excepcionales. · p.8",
+      "NORMATIVA US · Artículo 13. Exámenes parciales y finales. · p.7",
+      "NORMATIVA US · Artículo 10. Tribunales específicos de evaluación. · p.5",
+      "NORMATIVA US · Artículo 11. Actividades de evaluación continua. · p.6"
+    ]
+  },
+  {
+    "pregunta": "¿Cómo se evalúa Computación Cuántica Avanzada?",
+    "siglas": null,
+    "debe_contener": [],
+    "sin_respuesta": true,
+    "nota": "Asignatura que no existe en el grado: no debe inventarse criterios",
+    "respuesta": "No dispongo de fragmentos que describan el sistema de evaluación de la asignatura “Computación Cuántica Avanzada”. Por lo tanto, no puedo proporcionar esa información.",
+    "ok_busqueda": true,
+    "faltan": [],
+    "fragmentos": [
+      "ADDA · Sistemas y criterios de evaluación y calificación del grupo · p.5",
+      "RC · Sistemas y criterios de evaluación y calificación del grupo · p.8",
+      "EDC · Sistemas y criterios de evaluación y calificación del grupo · p.6",
+      "EC · Sistemas y criterios de evaluación y calificación del grupo · p.7",
+      "NORMATIVA US · Artículo 8. Aprobado por curso. · p.5",
+      "NORMATIVA US · Artículo 31. Conservación de documentos3. · p.12",
+      "NORMATIVA US · Artículo 11. Actividades de evaluación continua. · p.6",
+      "NORMATIVA US · Artículo 11. Actividades de evaluación continua. · p.6"
+    ]
+  }
+]

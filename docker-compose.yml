@@ -1,6 +1,8 @@
 services:
   backend:
-    build: ./backend
+    build:
+      context: .                     # raíz del repo: la imagen necesita backend/ y chroma_db/
+      dockerfile: backend/Dockerfile
     ports:
       - "8000:8000"
     env_file: .env            # GROQ_API_KEY y LLM_MODEL; nunca se copia dentro de la imagen
