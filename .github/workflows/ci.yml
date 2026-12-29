@@ -16,5 +16,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      # PyTorch solo para CPU: la versión normal trae CUDA (unos 2 GB) y el CI tardaría mucho más
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install pytest
       - run: pytest
