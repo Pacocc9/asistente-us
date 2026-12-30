@@ -90,6 +90,8 @@ Web en http://localhost:5173 y API en http://localhost:8000/docs.
 **Sin Docker:**
 
 ```bash
+cp .env.example .env            # en Windows: copy .env.example .env  (y pon tu GROQ_API_KEY)
+
 # Backend
 cd backend
 python -m venv .venv
